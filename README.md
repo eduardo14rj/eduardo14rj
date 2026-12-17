@@ -44,8 +44,8 @@ Leitura de mensagens e conversas do WhatsApp com integração à OpenAI, via RES
 
 #### 🔬 Estudos recentes (públicos aqui)
 
-- **[kafkabank](https://github.com/eduardo14rj/kafkabank)** — estudo de mensageria com Kafka em TypeScript.
-- **[garimpo-livre](https://github.com/eduardo14rj/garimpo-livre)** — scraping de produtos do Mercado Livre e ranking por custo-benefício, sem LLM, em Rust.
+- **[kafkabank](https://github.com/eduardo14rj/kafkabank)** — simulação de transferências bancárias com Kafka: consumer groups, retry e DLQ (TypeScript, Fastify, React).
+- **[garimpo-livre](https://github.com/eduardo14rj/garimpo-livre)** — app desktop (Tauri 2, Rust + TypeScript) que coleta ofertas do Mercado Livre e ranqueia por custo-benefício, sem LLM.
 
 ---
 
