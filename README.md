@@ -24,19 +24,19 @@ No dia a dia, uso IA seguindo **Spec-Driven Development (SDD)**: a especificaç�
 
 > Os projetos abaixo são de clientes ou de uso interno, por isso o código não é público.
 
-**Plataforma de agentes de IA para WhatsApp — Inteleduc** · *2026 – atual*
+**Plataforma de agentes de IA para WhatsApp — Inteleduc** · *2026 – atual*  
 Agentes de IA para atendimento, suporte e prospecção via WhatsApp, com áreas de trabalho independentes (multi-tenant), editor visual de pipelines de agentes, servidor MCP e acompanhamento das execuções em tempo real via SSE.
 `Node.js` `TypeScript` `NestJS` `Fastify` `MongoDB` `OpenAI` `Keycloak` `React`
 
-**Plataforma educacional (EAD) — Inteleduc** · *2022 – 2025*
+**Plataforma educacional (EAD) — Inteleduc** · *2022 – 2025*  
 Desenvolvimento full stack da plataforma, com design system interno, integrações de pagamento (Stripe e Asaas), Azure (Blob Storage, Service Bus, Key Vault) e recursos de IA com a OpenAI.
 `C#` `ASP.NET Core` `Blazor` `EF Core` `SQL Server` `PostgreSQL` `Hangfire` `Azure`
 
-**PDV Up e Moda Up — Alterdata Software** · *2025 – 2026*
+**PDV Up e Moda Up — Alterdata Software** · *2025 – 2026*  
 Frente de caixa (PDV) para varejo, com foco no front-end em Angular e gerenciamento de estado com RxJS, em time ágil (Scrum).
 `Angular` `TypeScript` `RxJS` `C#` `SQL Server`
 
-**Whatfy** · *2024 – 2025*
+**Whatfy** · *2024 – 2025*  
 Leitura de mensagens e conversas do WhatsApp com integração à OpenAI, via REST e WebSocket.
 `React` `TypeScript` `NestJS` `WebSocket` `OpenAI`
 
